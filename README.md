@@ -73,7 +73,7 @@ Arduino-based motion alarm using a PIR sensor, photoresistor, buzzer, LED, and L
 
 Competition robot programming using Java and WPILib, including swerve drive and robot control systems.
 
-### TITAN-8
+### [TITAN-8](https://github.com/Devaughn-Henry/TITAN-8)
 
 An 8-bit breadboard computer using digital logic ICs, exploring clock circuits, registers, arithmetic logic units, memory, and instruction execution.
 
