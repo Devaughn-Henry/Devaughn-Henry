@@ -77,7 +77,7 @@ Competition robot programming using Java and WPILib, including swerve drive and 
 
 An 8-bit breadboard computer using digital logic ICs, exploring clock circuits, registers, arithmetic logic units, memory, and instruction execution.
 
-### Assistive Haptic Headband
+### [Assistive Haptic Headband](https://github.com/Devaughn-Henry/Assistive-Haptic-Headband)
 
 A wearable obstacle detection system using an ESP32, time-of-flight sensors, and directional haptic feedback designed to assist individuals with visual impairments.
 
